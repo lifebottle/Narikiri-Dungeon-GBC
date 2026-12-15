@@ -1,0 +1,1038 @@
+<SceneText>
+  <FriendlyName>Bank_21_05</FriendlyName>
+  <Strings>
+    <Section>Speaker</Section>
+  </Strings>
+  <Strings>
+    <Section>Main</Section>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>[CTRL_03_D9]どうぐや[NL]
+「テンダロイン」[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0231 | bank $21</Notes>
+      <Id>0</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>[CTRL_03_D9]たべものや[NL]
+「サーロイン」[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0232 | bank $21</Notes>
+      <Id>1</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>いらっしゃいませ。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0233 | bank $21</Notes>
+      <Id>2</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>おいしいよ！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0234 | bank $21</Notes>
+      <Id>3</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ダンジョンに　はいるための[NL]
+あいことばを、てにいれました。[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0235 | bank $21</Notes>
+      <Id>4</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・ありゃ！[CN]
+あつさで、ゆでたまごになって[NL]
+しまっておるわい！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0236 | bank $21</Notes>
+      <Id>5</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>てがみを　あずかりました。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0237 | bank $21</Notes>
+      <Id>6</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>「ぎょたく」を[NL]
+わたしました。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0238 | bank $21</Notes>
+      <Id>7</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ウッヒョ～！！！[CN]
+・・・あ～、ゴホン！[CN]
+この「ウッヒョ～！」というのは[NL]
+おおものを　あげたときの・・・[CN]
+ゆいしょただしい、かけごえだ。[NL]
+つりびとの　じょうしき！[CN]
+なにはともかく、たいしたものだ！[NL]
+それで、やつは・・・？[CN]
+そうか・・・ちゃんとリリース[NL]
+したか・・・[CN]
+ならば・・・ふたたび、戦うことも[NL]
+あるだろう・・・[CN]
+わたしも、うかうかしては[NL]
+いられないな！[CN]
+・・・とりあえず、わたしから[NL]
+きみたちに、おいわいをおくろう！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0239 | bank $21</Notes>
+      <Id>8</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>[CTRL_05_C8_A8_00]を[NL]
+もらいました。[CN]
+[CTRL_05_C0_6E]を[NL]
+もらいました。[CN]
+[CTRL_05_C8_8B_00]を[NL]
+もらいました。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0240 | bank $21</Notes>
+      <Id>9</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>たのまれごと　ＮＯ．４[NL]
+かいけつ！[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0241 | bank $21</Notes>
+      <Id>10</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>＜せいこう　ほうしゅう＞[NL]
+「７５０ガルド」[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0242 | bank $21</Notes>
+      <Id>11</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・・・・[NL]
+みずくさが、プラリプラリ・・・[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0243 | bank $21</Notes>
+      <Id>12</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ざんねん・・・こものでした。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0244 | bank $21</Notes>
+      <Id>13</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>うわ！！！[NL]
+すごい「ひき」です！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0245 | bank $21</Notes>
+      <Id>14</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・つりいとを[NL]
+きられてしまいました。[CN]
+しかし、いま　みえた　かげは[NL]
+まさに・・・かいぎょ・・・[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0246 | bank $21</Notes>
+      <Id>15</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>うわ！！！[NL]
+すごい「ひき」です！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0247 | bank $21</Notes>
+      <Id>16</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ウッヒョ～！[NL]
+これは、すごい！！！[CN]
+「ぎょたく」を[NL]
+とっておきましょう。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0248 | bank $21</Notes>
+      <Id>17</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・・・・[NL]
+みずくさが、プラリプラリ・・・[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0249 | bank $21</Notes>
+      <Id>18</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ざんねん・・・こものでした。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0250 | bank $21</Notes>
+      <Id>19</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>うわ！！！[NL]
+すごい「ひき」です！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0251 | bank $21</Notes>
+      <Id>20</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・つりいとを[NL]
+きられてしまいました。[CN]
+しかし、いま　みえた　かげは[NL]
+まさに・・・かいぎょ・・・[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0252 | bank $21</Notes>
+      <Id>21</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>じつは、そのもんだいと[NL]
+もうしますのは　ですな・・・[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0253 | bank $21</Notes>
+      <Id>22</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>おどりこのマリーが[NL]
+あつさのあまり、ダウン・・・[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0254 | bank $21</Notes>
+      <Id>23</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>それから、ささいな　もめごとから[NL]
+ちょうきょうしが、たいだん・・・[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0255 | bank $21</Notes>
+      <Id>24</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>いまは、しいくがかりのダンが[NL]
+のこっているのみです。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0256 | bank $21</Notes>
+      <Id>25</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>さらに、ピエロのジョンが[NL]
+けいこちゅうに、あしをこっせつ。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0257 | bank $21</Notes>
+      <Id>26</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ゆえに・・・[CN]
+おどりこ、ちょうきょうし[NL]
+ピエロが、ふそくしております。[CN]
+・・・じつに、ささいなもんだい[NL]
+では　ございますが・・・[CN]
+わが、ベロボンいちざのこうえんに[NL]
+やや、ししょうが　あるのです。[CN]
+あなたがたは、いろいろなことを[NL]
+こなせると、ききおよんでおります[CN]
+そこで、かる～く、これらの[NL]
+さんやく、こなしていただきたい！[CN]
+さて、そのためには、ちょっとした[NL]
+レッスンを・・・[CN]
+うけていただかなくては[NL]
+なりませんな。[CN]
+いや、ほんの　すこしですよ。[CN]
+ぜんいんに、レッスンをうけたあと[NL]
+わたくしに、おしらせください。[CN]
+それでは、ひとつ、かる～く[NL]
+おねがいいたします。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0258 | bank $21</Notes>
+      <Id>27</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>[CTRL_05_C0_2E]を[NL]
+もらいました。[CN]
+[CTRL_05_C0_4B]を[NL]
+もらいました。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0259 | bank $21</Notes>
+      <Id>28</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>たのまれごと　ＮＯ．７[NL]
+かいけつ！[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0260 | bank $21</Notes>
+      <Id>29</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>＜せいこう　ほうしゅう＞[NL]
+「１０００ガルド」[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0261 | bank $21</Notes>
+      <Id>30</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>レディース　＆　ジェントルメン！[NL]
+おっとちゃん　おっかちゃん！[CN]
+たいへんながらく、おまたせ[NL]
+いたしました！[CN]
+ベロボンいちざ、オリーブ村[NL]
+こうえんの　はじまりです！[CN]
+まず、[メル]のＤＡＮＣＥ！[NL]
+ダンス！　ダァ～ンス！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0262 | bank $21</Notes>
+      <Id>31</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>イエーイ！　ノッてきたぜい！[NL]
+ＮＥＸＴ！！！[CN]
+かわいい　どうぶつたちの[NL]
+たのしい　げいですよ～！[CN]
+ゲイでは　ないですよ～！[CN]
+では、ちょうきょうし[ディオ]！[NL]
+れっつらゴー！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0263 | bank $21</Notes>
+      <Id>32</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ガォ！！！[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0264 | bank $21</Notes>
+      <Id>33</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>[クルール]♪　[クルール]！[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0265 | bank $21</Notes>
+      <Id>34</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ガォ～ン！！！[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0266 | bank $21</Notes>
+      <Id>35</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ガォ～ン！！！[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0267 | bank $21</Notes>
+      <Id>36</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>[クルール]♪　[クルール]！[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0268 | bank $21</Notes>
+      <Id>37</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ウキュ・・・・キュウ・・・・[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0269 | bank $21</Notes>
+      <Id>38</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ガォ～ン！！！[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0270 | bank $21</Notes>
+      <Id>39</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ガォ～ン！！！[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0271 | bank $21</Notes>
+      <Id>40</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ガォ～ン！！！[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0272 | bank $21</Notes>
+      <Id>41</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>は～い　ありがとう！！！[NL]
+それでは、つぎいってみよう！[CN]
+[メル]と[ディオ]の[NL]
+アクロバット！！！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0273 | bank $21</Notes>
+      <Id>42</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>うぉー！　はくしゅ　はくしゅ！[NL]
+イエーイ！[CN]
+ありがとう、みなさん！[NL]
+ありがとう！！！[CN]
+・・・あっ、おひねりは[NL]
+わたくしに！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0274 | bank $21</Notes>
+      <Id>43</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>はい、ワン・ツー！　ワン・ツー！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0275 | bank $21</Notes>
+      <Id>44</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>アップ・ダウン！アップ・ダウン！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0276 | bank $21</Notes>
+      <Id>45</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>はい、ちょうのように　まう！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0277 | bank $21</Notes>
+      <Id>46</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ハチのように　キックキック！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0278 | bank $21</Notes>
+      <Id>47</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>そ～れ、そ～れ、ヒヨコのダンス[HEART][NL]
+かわいくおしりをつきだして～[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0279 | bank $21</Notes>
+      <Id>48</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>りょうてをあげて～♪[NL]
+ハラホロヒレハレ～[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0280 | bank $21</Notes>
+      <Id>49</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ウッ！　ハッ！　ウッ！　ハッ！[NL]
+めせんにきをつけて～[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0281 | bank $21</Notes>
+      <Id>50</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ひとみから、こうせんをだす[NL]
+くらいのきもちで～[CN]
+は～い、は～い、くるっとまわって[NL]
+きめポーズ！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0282 | bank $21</Notes>
+      <Id>51</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・・・・[NL]
+・・・・・・[CN]
+・・・ばっちりね。[NL]
+これで、ダンスはＯＫよ。[CN]
+これを、もっていって。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0283 | bank $21</Notes>
+      <Id>52</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>[CTRL_05_C0_48]を[NL]
+もらいました。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0284 | bank $21</Notes>
+      <Id>53</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>はい、ワン・ツー！　ワン・ツー！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0285 | bank $21</Notes>
+      <Id>54</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>アップ・ダウン！アップ・ダウン！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0286 | bank $21</Notes>
+      <Id>55</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・・・・[NL]
+いい　かんじ　なんだけど・・・[CN]
+なんていうか、もうすこしだけ[NL]
+からだの「キレ」が、ほしいわね。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0287 | bank $21</Notes>
+      <Id>56</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>もうすこし、おどりこの[NL]
+しゅぎょうを　していらっしゃい。[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0288 | bank $21</Notes>
+      <Id>57</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・あら？　かわりに[NL]
+おどってくれる　女の子？[CN]
+そう・・・だったら・・・[NL]
+「[CTRL_05_C0_47]」を、きないとね。[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0289 | bank $21</Notes>
+      <Id>58</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>よーし、よーし。[NL]
+ぼんずは、よーくわかってるだぁ。[CN]
+ぼんずと、ジャンボは[NL]
+もう、ともだちだぁ。[CN]
+どうぶつに、げいをやらす[NL]
+ほうほうは、いろいろ　あるだぁ。[CN]
+こわがらせて、いうことを[NL]
+きかせるほうほうとぉ・・・[CN]
+ごほうびのエサで、つって[NL]
+いうことをきかせるほうほう・・・[CN]
+でも、いちばんは・・・[NL]
+ともだちに、なることだぁ・・・[CN]
+人も　どうぶつも　かんけいなく[NL]
+たがいに、しんらいすることだぁ。[CN]
+ぼんずになら、ジャンボを[NL]
+まかせられるだぁ・・・[CN]
+なぁ・・・ぼんず・・・[NL]
+いや、[ディオ]・・・[CN]
+・・・・・・[NL]
+[ディオ]にぃ、これ、やるだぁ。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0290 | bank $21</Notes>
+      <Id>59</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>[CTRL_05_C0_2A]を[NL]
+もらいました。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0291 | bank $21</Notes>
+      <Id>60</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>じつはぁ、まえにいた[NL]
+ちょうきょうしがぁ・・・[CN]
+ベロボンだんちょうと、ギャラの[NL]
+ことで、もめちまってなぁ・・・[CN]
+「ピンハネだんちょうめ！」って[NL]
+でてっちまっただぁ・・・[CN]
+おらぁ、しいくがかりだぁ。[NL]
+どうぶつは、すきだけどもぉ・・・[CN]
+「げいをしこむ」なんてことは[NL]
+しょうに　あわねぇ・・・[CN]
+なにより、おらぁ・・・[NL]
+ひとまえで、なにかするとぉ・・・[CN]
+あがっちまってぇ・・・[NL]
+ますますぅ・・・[CN]
+こうどうがぁ・・・[NL]
+にぶくなっちまうだぁ・・・[CN]
+そこでぇ・・・ぼんずにぃ・・・[NL]
+「ちょうきょうし」なぁ・・・[CN]
+やってもらいてぇだよ。[CN]
+おじょうちゃんはぁ、おどりを[NL]
+おどるんだからぁ・・・[CN]
+「ちょうきょうし」は[NL]
+ぼんずのほうだぁ・・・[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0292 | bank $21</Notes>
+      <Id>61</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>いいね、いいね！[NL]
+ふたりとも、もうＯＫだよ。[CN]
+きをつけてね。[NL]
+・・・あしを、おらないようにね。[CN]
+・・・ああ、そうだ。[NL]
+これ、あげるよ！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0293 | bank $21</Notes>
+      <Id>62</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>[CTRL_05_C0_29]を[NL]
+もらいました。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0294 | bank $21</Notes>
+      <Id>63</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ガォ！！！[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0295 | bank $21</Notes>
+      <Id>64</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・ん？[NL]
+だれだい？　きみたちは・・・[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0296 | bank $21</Notes>
+      <Id>65</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>あなたが・・・[NL]
+クラースですね・・・？[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0297 | bank $21</Notes>
+      <Id>66</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・きみは！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0298 | bank $21</Notes>
+      <Id>67</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・きみは、せいれいなのか？[NL]
+・・・いや、ちがうな。[CN]
+なにか・・・[NL]
+いしつな　オーラが　みえる・・・[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0299 | bank $21</Notes>
+      <Id>68</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>わたしは・・・ノルン。[CN]
+うしなわれた　しょうかんじゅつを[NL]
+ふっかつ　させた・・・[CN]
+いだいなる　がくしゃ・・・[NL]
+クラース・・・[CN]
+あなたに、おねがいしたいことが[NL]
+あります。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0300 | bank $21</Notes>
+      <Id>69</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・なぜ、わたしのことを[NL]
+しっているんだ？[CN]
+それに・・・[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0301 | bank $21</Notes>
+      <Id>70</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・この子たちは[NL]
+いったい・・・・・・[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0302 | bank $21</Notes>
+      <Id>71</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・このふたりは・・・[NL]
+おおきな　つみをせおっています。[CN]
+・・・そして、６人の[NL]
+時空戦士のなかでも・・・[CN]
+そのことに　ついて、あなたは[NL]
+いちばんよくしっているはずです。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0303 | bank $21</Notes>
+      <Id>72</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・どういうことだ？[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0304 | bank $21</Notes>
+      <Id>73</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>それは・・・[CN]
+いまは、まだ、このふたりに[NL]
+きかせることは　できません。[CN]
+クラース・・・[NL]
+あなただけに　おきかせします。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0305 | bank $21</Notes>
+      <Id>74</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>みらいの　アーチェに[NL]
+あったのか・・・[CN]
+・・・なるほど。[NL]
+ははは、あいかわらずだな。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0306 | bank $21</Notes>
+      <Id>75</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・それは、りかいできる。[CN]
+わたしじしん、時空をこえたことが[NL]
+あるのだから。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0307 | bank $21</Notes>
+      <Id>76</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・ダオス？[CN]
+・・・ダオスが・・・[NL]
+どうしたと　いうんだ。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0308 | bank $21</Notes>
+      <Id>77</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・そんな！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0309 | bank $21</Notes>
+      <Id>78</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>そうか・・・[NL]
+・・・マナ・・・か・・・[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0310 | bank $21</Notes>
+      <Id>79</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・しんじられん。[CN]
+あまりにも・・・むごい。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0311 | bank $21</Notes>
+      <Id>80</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・この子たちは・・・[CN]
+じぶんでじぶんを　みつけなければ[NL]
+なりません。[CN]
+そのために、あなたたち時空戦士の[NL]
+ちからを　かりているのです。[CN]
+・・・クラース・・・[NL]
+・・・しんじてください。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0312 | bank $21</Notes>
+      <Id>81</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・時空を　こえて　やってきた[NL]
+しょうねんたちよ・・・[CN]
+・・・・・・[NL]
+・・・きみたちは・・・[CN]
+「ダオス戦えき」に　ついて、[NL]
+どこまで　しっているんだ？[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0313 | bank $21</Notes>
+      <Id>82</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・そのかお　では・・・[NL]
+こんなところ　かな？[CN]
+「むかし、ダオスという男が[NL]
+どこからともなくあらわれ・・・[CN]
+「ミッドガルズという　くにを[NL]
+こうげきした・・・[CN]
+「しんりゃくしゃダオスとの[NL]
+戦争の　まくあけ　である・・・[CN]
+「そんなダオスに　たちむかった[NL]
+ものたちが　いた・・・[CN]
+「剣士クレスと、[NL]
+その　なかま　だった・・・[CN]
+「クレスたちの　かつやくで、[NL]
+ダオスは　たおされ・・・[CN]
+「この　せかいに[NL]
+へいわが　もどった」[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0314 | bank $21</Notes>
+      <Id>83</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・やはり、[NL]
+にんげんと　いうものは・・・[CN]
+じぶんに　つごうのいい　れきしを[NL]
+つくりだして　しまうものなのか。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0315 | bank $21</Notes>
+      <Id>84</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・いいか？[CN]
+げんじつは、そんなたんじゅんな[NL]
+ものではない。[CN]
+ほろぼされたミッドガルズが[NL]
+なんの　つみも　ないくにで・・・[CN]
+ダオスが、ざんぎゃくひどうな[NL]
+しんりゃくしゃ　かといえば・・・[CN]
+・・・わたしは、[NL]
+ちがう・・・と　こたえるだろう。[CN]
+戦争は、おたがいの　せいぎの[NL]
+ぶつかりあい　だ・・・[CN]
+・・・ダオスは、まかがくを[NL]
+にくんでいた。[CN]
+「マナ」を　しょうひする、[NL]
+まかがくを・・・[CN]
+マナとは、ちょうしぜんてきな[NL]
+「ちからのみなもと」のことだ。[CN]
+まかがくは、そのマナを[NL]
+たいりょうにしょうひしてしまう。[CN]
+とくに、戦争もくてきで[NL]
+つくられた「まかがくへいき」は[CN]
+せかいじゅユグドラシルを[NL]
+からしてしまうほどだった・・・[CN]
+ダオスは、そのそんざいが[NL]
+ゆるせなかった・・・[CN]
+・・・・・・・・・[NL]
+・・・・・・・・・[CN]
+・・・いずれ、きみたちは[NL]
+クレスに、あうことになるだろう。[CN]
+ダオスについて、もっとくわしく[NL]
+はなしてくれるはずだ。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0316 | bank $21</Notes>
+      <Id>85</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・これを、わたしておこう。[NL]
+「かぜのもんしょう」だ。[CN]
+これを　もっていけば・・・[CN]
+「かぜのたに」の[NL]
+いりぐちが、ひらかれるはずだ。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0317 | bank $21</Notes>
+      <Id>86</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ダンジョンに　はいるための[NL]
+カギを、てにいれました。[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0318 | bank $21</Notes>
+      <Id>87</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・わかったぞ。[NL]
+このきごうは、こう　よむんだ。[CN]
+「いせきにねむる、死のほうがくに[NL]
+よりしデルタ・・・[CN]
+「これに　ふれしもの、おおいなる[NL]
+ちからを　みるものなり」[CN]
+デルタは、さんかくだ・・・[CN]
+「死のほうがく」これは[NL]
+「きた」を　いみするんだろう。[CN]
+「もっとも　きたの　さんかく」[NL]
+こんなところかな・・・[CN]
+ついでに・・・[NL]
+と、いってはなんだが・・・[CN]
+どこかで　また、このきごうを[NL]
+みかけた時の　ために・・・[CN]
+よみかたを　おしえておこう。[NL]
+ただし・・・[CN]
+「かいどく」の特技が　ないと[NL]
+りかいできないぞ。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0319 | bank $21</Notes>
+      <Id>88</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>「こだいもじのよみかた」を[NL]
+おしえてもらいました。[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0320 | bank $21</Notes>
+      <Id>89</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>「[CTRL_05_C0_6A]」を[NL]
+もらいました。[CN]
+戦ったことのある　あいての[NL]
+「じょうほう」や「すがた」などを[CN]
+みることができるという、[NL]
+べんりな　どうぐです。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0321 | bank $21</Notes>
+      <Id>90</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>「ほのお」と「かぜ」を[NL]
+あやつる・・・[CN]
+コスチュームで　いうと・・・[NL]
+「[OUTFIT]ソーサラー」でしょうか？[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0322 | bank $21</Notes>
+      <Id>91</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>「[OUTFIT]クラース」オーダーメイドの[NL]
+ヒントを　つかみました。[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0323 | bank $21</Notes>
+      <Id>92</Id>
+      <Status>To Do</Status>
+    </Entry>
+  </Strings>
+  <Strings>
+    <Section>system</Section>
+  </Strings>
+</SceneText>

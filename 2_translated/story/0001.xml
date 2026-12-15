@@ -1,0 +1,282 @@
+<SceneText>
+  <FriendlyName>Bank_19_01</FriendlyName>
+  <Strings>
+    <Section>Speaker</Section>
+  </Strings>
+  <Strings>
+    <Section>Main</Section>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>マップに　ひょうじされている[NL]
+てきをすべて　たおすことで・・・[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0001 | bank $19</Notes>
+      <Id>0</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>フロアアイテムの　はいった[NL]
+たからばこが　しゅつげんします。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0002 | bank $19</Notes>
+      <Id>1</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>この　たからばこは、うえにのって[NL]
+とってください。[CN]
+なお、たからばこを　とらなくても[NL]
+つぎのフロアに　いけますが・・・[CN]
+あとで、かなしいことに[NL]
+なるかもしれません・・・[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0003 | bank $19</Notes>
+      <Id>2</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>[CTRL_03_D9]フロアアイテムの　たからばこが[NL]
+しゅつげんしました。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0004 | bank $19</Notes>
+      <Id>3</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>「ギル」と「カイ」の[NL]
+コスチュームが、かがやきました。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0005 | bank $19</Notes>
+      <Id>4</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>とびらが、ひらきました。[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0006 | bank $19</Notes>
+      <Id>5</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>けっかいのようなものが　あって、[NL]
+ちかづけません！[CN]
+ドルアーガと　戦う時に[NL]
+ふさわしい　コスチュームは・・・[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0007 | bank $19</Notes>
+      <Id>6</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>「ギル」と「カイ」の[NL]
+コスチュームが、かがやきました。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0008 | bank $19</Notes>
+      <Id>7</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>わがなは、ドルアーガ！[CN]
+はかい！　はかい！　はかい！[NL]
+はかぃぃぃぃぃぃぃぃぃ！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0009 | bank $19</Notes>
+      <Id>8</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ありがとう、ギル！[CN]
+あくま　ドルアーガは[NL]
+たおされました。[CN]
+わたしは、ドルアーガにやぶれ、[NL]
+いしに　かえられていました。[CN]
+これで、ようやく[NL]
+かえることが　できます。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0010 | bank $19</Notes>
+      <Id>9</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>（・・・なりきっています）[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0011 | bank $19</Notes>
+      <Id>10</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>これで、このせかいは・・・[CN]
+ブルークリスタルロッドのかがやき[NL]
+に、てらされることでしょう。[CN]
+そらのかみ「アヌ」の　しゅごが[NL]
+あらんことを・・・[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0012 | bank $19</Notes>
+      <Id>11</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>（これまた・・・[NL]
+・・・なりきっています）[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0013 | bank $19</Notes>
+      <Id>12</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ありがとう！[NL]
+めがみイシターよ！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0014 | bank $19</Notes>
+      <Id>13</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ゆうきを　ちからにかえる・・・[NL]
+この、おうごんのよろい！[CN]
+あくまを　うちたおした　剣[NL]
+エクスカリバー！[CN]
+われは、ゆうしゃ「ギルガメス」！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0015 | bank $19</Notes>
+      <Id>14</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>いまこそ、このせかいに！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0016 | bank $19</Notes>
+      <Id>15</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>ブルークリスタルロッドの[NL]
+ひかり、あれ！[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0017 | bank $19</Notes>
+      <Id>16</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>（・・・・・・[NL]
+なにやら、とことん・・・）[CN]
+（・・・なりきっています）[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0018 | bank $19</Notes>
+      <Id>17</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>「[CTRL_05_C8_A3_00]」を[NL]
+てにいれました。[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0019 | bank $19</Notes>
+      <Id>18</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>[CTRL_05_C8_00_04]を[NL]
+てにいれました。[CN]
+「フロアアイテム」の[NL]
+せつめいを　ききますか？[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0020 | bank $19</Notes>
+      <Id>19</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>[CTRL_03_D9]フロアアイテムの　たからばこが[NL]
+しゅつげんしました。[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0021 | bank $19</Notes>
+      <Id>20</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>[CTRL_05_E8_03][NL]
+を　てにいれました。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0022 | bank $19</Notes>
+      <Id>21</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>アルカナカードを[NL]
+てにいれました。[CN]
+アルカナ２[NL]
+「ＴＨＥ　ＰＲＩＥＳＴ」[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0023 | bank $19</Notes>
+      <Id>22</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>・・・じょうねつ。[CN]
+それは、ちからをもった[NL]
+つよいおもい・・・[CN]
+たとえ、まちがったほうこうに[NL]
+すすんだとしても・・・[CN]
+あつきこころ、それはだれにも[NL]
+とめられはしない。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0024 | bank $19</Notes>
+      <Id>23</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>すでにあなたたちは、このばしょの[NL]
+「かこ」に　ふれています。[CN]
+さあ、もどりましょう。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0025 | bank $19</Notes>
+      <Id>24</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>つみぶかき　ものよ・・・[NL]
+人の　こころを　しれ・・・[CN]
+ひとびとの　ねがいを[NL]
+６　かなえよ。[CN][END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0026 | bank $19</Notes>
+      <Id>25</Id>
+      <Status>To Do</Status>
+    </Entry>
+    <Entry>
+      <PointerOffset/>
+      <JapaneseText>とびらが、ひらきました。[END]</JapaneseText>
+      <EnglishText/>
+      <Notes>#0027 | bank $19</Notes>
+      <Id>26</Id>
+      <Status>To Do</Status>
+    </Entry>
+  </Strings>
+  <Strings>
+    <Section>system</Section>
+  </Strings>
+</SceneText>
